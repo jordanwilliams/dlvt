@@ -1,12 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { seasons } from '@/data/seasons';
-import { getGames, getScores, isRegularSeasonOver } from '@/lib/stats';
-import {
-  getClimb,
-  getScoreBuckets,
-  getTrends,
-  getWeeklyRanks,
-} from '@/lib/trends';
+import { isRegularSeasonOver } from '@/lib/stats';
+import { getClimb, getTrends, getWeeklyRanks } from '@/lib/trends';
 import type { Season } from '@/lib/types';
 
 function season(year: number, wins: Record<string, number>): Season {
@@ -89,29 +84,4 @@ describe('getWeeklyRanks', () => {
       }
     }
   );
-});
-
-describe('getScoreBuckets', () => {
-  it('counts every score once', () => {
-    const scores = getScores(getGames(seasons, ['regular', 'playoff']));
-    const total = getScoreBuckets(scores).reduce((sum, b) => sum + b.count, 0);
-    expect(total).toBe(scores.length);
-  });
-
-  it('puts a round number in the bucket it starts and keeps gaps', () => {
-    const score = { ownerId: 'a', opponentId: 'b', year: 2024, week: 1 };
-    expect(
-      getScoreBuckets([
-        { ...score, points: 100 },
-        { ...score, points: 89.99 },
-        { ...score, points: 121 },
-      ])
-    ).toEqual([
-      { from: 80, count: 1 },
-      { from: 90, count: 0 },
-      { from: 100, count: 1 },
-      { from: 110, count: 0 },
-      { from: 120, count: 1 },
-    ]);
-  });
 });

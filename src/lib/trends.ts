@@ -1,9 +1,4 @@
-import {
-  getGames,
-  isRegularSeasonOver,
-  type Scope,
-  type Score,
-} from '@/lib/stats';
+import { getGames, isRegularSeasonOver, type Scope } from '@/lib/stats';
 import type { Season } from '@/lib/types';
 
 /** One value per owner at each point; owners not in the league yet are absent. */
@@ -64,7 +59,7 @@ export type Trends = {
  * Regular season wins over the last few seasons against the few before, most
  * improved first. Skips a season in progress and owners who missed one.
  */
-export function getTrends(seasons: Season[], span = 3): Trends {
+export function getTrends(seasons: Season[], span = 2): Trends {
   const window = oldestFirst(seasons)
     .filter(isRegularSeasonOver)
     .slice(-span * 2);
@@ -129,19 +124,4 @@ export function getWeeklyRanks(season: Season): TimelinePoint[] {
     );
   }
   return weeks;
-}
-
-export type ScoreBucket = { from: number; count: number };
-
-/** Scores grouped into even ranges, including empty ones in between. */
-export function getScoreBuckets(scores: Score[], size = 10): ScoreBucket[] {
-  if (scores.length === 0) return [];
-  const indexes = scores.map(({ points }) => Math.floor(points / size));
-  const first = Math.min(...indexes);
-  const counts = Array.from(
-    { length: Math.max(...indexes) - first + 1 },
-    () => 0
-  );
-  for (const index of indexes) counts[index - first] += 1;
-  return counts.map((count, i) => ({ from: (first + i) * size, count }));
 }

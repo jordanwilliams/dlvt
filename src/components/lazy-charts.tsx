@@ -19,9 +19,3 @@ export const LazyMarginsChart = lazy(() =>
     default: module.MarginsChart,
   }))
 );
-
-export const LazyScoreSpreadChart = lazy(() =>
-  import('@/components/charts/score-spread-chart').then((module) => ({
-    default: module.ScoreSpreadChart,
-  }))
-);

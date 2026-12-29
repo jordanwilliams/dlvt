@@ -20,7 +20,7 @@ Vite, React, TypeScript, Tailwind, shadcn/ui, Recharts, TanStack Router, Vercel.
 - [x] **Owners**: career stats, finish by season, every season, record against everyone
 - [x] **All-time**: wins over time, sortable owner stats, regular season or playoffs
 - [x] **Head-to-head**: any two owners' games, margin of each, plus the full grid
-- [x] **Records**: spread of every score, top scores, blowouts, close games, streaks, best and worst seasons
+- [x] **Records**: career luck, top scores, blowouts, close games, streaks, best and worst seasons
 
 ## Luck
 
