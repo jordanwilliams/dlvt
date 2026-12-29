@@ -1,4 +1,5 @@
-import type { ReactNode } from 'react';
+import { Suspense, type ReactNode } from 'react';
+import { LazyScoreSpreadChart } from '@/components/lazy-charts';
 import { OwnerLink } from '@/components/owner-link';
 import { PageHeader } from '@/components/page-header';
 import {
@@ -10,7 +11,7 @@ import {
 } from '@/components/ui/card';
 import { getOwnerName } from '@/data/owners';
 import { seasons } from '@/data/seasons';
-import { formatLuck, formatRecord } from '@/lib/format';
+import { formatLuck, formatPoints, formatRecord } from '@/lib/format';
 import { getSeasonLuck, type SeasonLuck } from '@/lib/luck';
 import {
   getGames,
@@ -24,6 +25,7 @@ import {
   type Score,
   type Streak,
 } from '@/lib/stats';
+import { getScoreBuckets } from '@/lib/trends';
 
 type Entry = { title: ReactNode; detail: string; value: string };
 
@@ -74,6 +76,10 @@ const games = getGames(seasons, ['regular', 'playoff']);
 const regularGames = getGames(seasons, ['regular']);
 const scores = getScores(games);
 const margins = getMargins(games);
+const averageScore =
+  scores.reduce((sum, { points }) => sum + points, 0) / scores.length;
+const bucketSize = 10;
+const scoreBuckets = getScoreBuckets(scores, bucketSize);
 const seasonRecords = seasons
   .filter(isRegularSeasonOver)
   .flatMap((season) =>
@@ -150,6 +156,20 @@ export function RecordsPage() {
         title="Records"
         description="Regular season and playoffs since 2018, no consolation games"
       />
+      <Card>
+        <CardHeader>
+          <CardTitle>Every score</CardTitle>
+          <CardDescription>
+            How often teams land in each {bucketSize}-point range. The average
+            is {formatPoints(averageScore)}.
+          </CardDescription>
+        </CardHeader>
+        <CardContent>
+          <Suspense fallback={<div className="h-56" />}>
+            <LazyScoreSpreadChart buckets={scoreBuckets} size={bucketSize} />
+          </Suspense>
+        </CardContent>
+      </Card>
       <div className="grid gap-6 md:grid-cols-2">
         {sections.map(({ title, description, entries }) => (
           <Card key={title}>

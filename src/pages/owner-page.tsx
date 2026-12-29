@@ -1,4 +1,6 @@
 import { Link, useParams } from '@tanstack/react-router';
+import { Suspense } from 'react';
+import { LazyFinishChart } from '@/components/lazy-charts';
 import { PageHeader } from '@/components/page-header';
 import {
   Card,
@@ -69,6 +71,21 @@ function OwnerDetails({ ownerId }: { ownerId: string }) {
     const team = season.teams.find((t) => t.ownerId === ownerId);
     return team ? [{ ...team, year: season.year }] : [];
   });
+
+  const finishes = history
+    .flatMap((team) =>
+      team.finalRank === null
+        ? []
+        : [
+            {
+              year: team.year,
+              rank: team.finalRank,
+              record: formatRecord(team),
+              lostToiletBowl: toiletBowlYears.includes(team.year),
+            },
+          ]
+    )
+    .reverse();
 
   const regularGames = getGames(seasons, ['regular']);
   const opponents = owners
@@ -158,6 +175,25 @@ function OwnerDetails({ ownerId }: { ownerId: string }) {
           </dl>
         </CardContent>
       </Card>
+
+      {finishes.length > 1 && (
+        <Card>
+          <CardHeader>
+            <CardTitle>Finish by season</CardTitle>
+            <CardDescription>
+              Final placement after the playoffs
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <Suspense fallback={<div className="h-56" />}>
+              <LazyFinishChart
+                finishes={finishes}
+                teams={seasons[0].teams.length}
+              />
+            </Suspense>
+          </CardContent>
+        </Card>
+      )}
 
       <div className="grid items-start gap-6 md:grid-cols-[3fr_2fr]">
         <Card>

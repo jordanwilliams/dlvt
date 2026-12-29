@@ -2,8 +2,8 @@ import { Link } from '@tanstack/react-router';
 import { MatchupsCard } from '@/components/matchups-card';
 import { PageHeader } from '@/components/page-header';
 import { PlayoffsCard } from '@/components/playoffs-card';
-import { StandingsTable } from '@/components/standings-table';
 import { TitlesList } from '@/components/titles-list';
+import { TrendingCard } from '@/components/trending-card';
 import { Button } from '@/components/ui/button';
 import {
   Card,
@@ -17,7 +17,6 @@ import { latestSeason } from '@/data/league';
 import { getBracket } from '@/lib/bracket';
 
 export function HomePage() {
-  const isFinal = latestSeason.teams.some((team) => team.finalRank !== null);
   const nextGame = latestSeason.matchups.find((m) => m.winner === null);
 
   return (
@@ -54,17 +53,7 @@ export function HomePage() {
         <MatchupsCard season={latestSeason} initialWeek={nextGame?.week} />
       )}
 
-      <Card>
-        <CardHeader>
-          <CardTitle>Standings</CardTitle>
-          <CardDescription>
-            {isFinal ? 'Final placement' : 'Regular season seeding'}
-          </CardDescription>
-        </CardHeader>
-        <CardContent>
-          <StandingsTable season={latestSeason} />
-        </CardContent>
-      </Card>
+      <TrendingCard />
     </>
   );
 }

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { ClimbCard } from '@/components/climb-card';
 import { OwnerLink } from '@/components/owner-link';
 import { PageHeader } from '@/components/page-header';
 import { ScopeToggle } from '@/components/scope-toggle';
@@ -116,6 +117,7 @@ export function AllTimePage() {
       <PageHeader title="All-time" description="2018 on, titles from 2013">
         <ScopeToggle value={scope} onChange={handleScopeChange} />
       </PageHeader>
+      <ClimbCard scope={scope} />
       <Card>
         <CardContent>
           <Table>

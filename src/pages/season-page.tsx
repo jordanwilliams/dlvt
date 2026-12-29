@@ -2,6 +2,7 @@ import { useNavigate, useParams } from '@tanstack/react-router';
 import { MatchupsCard } from '@/components/matchups-card';
 import { PageHeader } from '@/components/page-header';
 import { PlayoffsCard } from '@/components/playoffs-card';
+import { StandingsRaceCard } from '@/components/standings-race-card';
 import { StandingsTable } from '@/components/standings-table';
 import {
   Card,
@@ -69,6 +70,7 @@ function SeasonDetails({ season }: { season: Season }) {
           <StandingsTable season={season} />
         </CardContent>
       </Card>
+      <StandingsRaceCard season={season} />
       <PlayoffsCard season={season} />
       <MatchupsCard season={season} />
     </>

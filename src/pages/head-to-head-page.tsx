@@ -1,5 +1,6 @@
 import { useNavigate, useSearch } from '@tanstack/react-router';
-import { useState } from 'react';
+import { Suspense, useState } from 'react';
+import { LazyMarginsChart } from '@/components/lazy-charts';
 import { MatchupRow } from '@/components/matchup-row';
 import { PageHeader } from '@/components/page-header';
 import { ScopeToggle } from '@/components/scope-toggle';
@@ -89,15 +90,22 @@ export function HeadToHeadPage() {
               These two haven't met{scope === 'playoff' && ' in the playoffs'}.
             </p>
           ) : (
-            <div className="grid gap-3 sm:grid-cols-2">
-              {history.map((game) => (
-                <MatchupRow
-                  key={`${game.year}-${game.week}`}
-                  matchup={game}
-                  label={`${game.year} · Week ${game.week}`}
-                />
-              ))}
-            </div>
+            <>
+              {history.length > 1 && (
+                <Suspense fallback={<div className="h-54" />}>
+                  <LazyMarginsChart games={history.toReversed()} a={a} b={b} />
+                </Suspense>
+              )}
+              <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                {history.map((game) => (
+                  <MatchupRow
+                    key={`${game.year}-${game.week}`}
+                    matchup={game}
+                    label={`${game.year} · Week ${game.week}`}
+                  />
+                ))}
+              </div>
+            </>
           )}
         </CardContent>
       </Card>
