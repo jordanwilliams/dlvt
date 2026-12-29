@@ -1,0 +1,1146 @@
+{
+  "year": 2019,
+  "regularSeasonWeeks": 13,
+  "playoffTeams": 6,
+  "teams": [
+    {
+      "ownerId": "kenny",
+      "name": "Keeping Up Wth The Copsey's",
+      "wins": 8,
+      "losses": 5,
+      "ties": 0,
+      "pointsFor": 1385,
+      "pointsAgainst": 1323,
+      "seed": 5,
+      "finalRank": 1
+    },
+    {
+      "ownerId": "alex",
+      "name": "Christian Missionaries",
+      "wins": 8,
+      "losses": 5,
+      "ties": 0,
+      "pointsFor": 1511,
+      "pointsAgainst": 1421,
+      "seed": 4,
+      "finalRank": 6
+    },
+    {
+      "ownerId": "cody",
+      "name": "Team Fields",
+      "wins": 6,
+      "losses": 7,
+      "ties": 0,
+      "pointsFor": 1529,
+      "pointsAgainst": 1608,
+      "seed": 6,
+      "finalRank": 5
+    },
+    {
+      "ownerId": "dan",
+      "name": "Touchdown Tom",
+      "wins": 4,
+      "losses": 9,
+      "ties": 0,
+      "pointsFor": 1484,
+      "pointsAgainst": 1515,
+      "seed": 9,
+      "finalRank": 10
+    },
+    {
+      "ownerId": "aaron",
+      "name": "Nothing but a (Jimmy) G Thang",
+      "wins": 8,
+      "losses": 5,
+      "ties": 0,
+      "pointsFor": 1555,
+      "pointsAgainst": 1598,
+      "seed": 2,
+      "finalRank": 2
+    },
+    {
+      "ownerId": "max",
+      "name": "Dankfoe20 .",
+      "wins": 5,
+      "losses": 8,
+      "ties": 0,
+      "pointsFor": 1569,
+      "pointsAgainst": 1445,
+      "seed": 7,
+      "finalRank": 7
+    },
+    {
+      "ownerId": "chase",
+      "name": "Team RG3PO",
+      "wins": 9,
+      "losses": 3,
+      "ties": 1,
+      "pointsFor": 1507,
+      "pointsAgainst": 1406,
+      "seed": 1,
+      "finalRank": 4
+    },
+    {
+      "ownerId": "collin",
+      "name": "Comeback Kid",
+      "wins": 8,
+      "losses": 5,
+      "ties": 0,
+      "pointsFor": 1550,
+      "pointsAgainst": 1514,
+      "seed": 3,
+      "finalRank": 3
+    },
+    {
+      "ownerId": "jordan",
+      "name": "Lord Commander",
+      "wins": 3,
+      "losses": 9,
+      "ties": 1,
+      "pointsFor": 1504,
+      "pointsAgainst": 1716,
+      "seed": 10,
+      "finalRank": 9
+    },
+    {
+      "ownerId": "ben",
+      "name": "Bout That Action Boss",
+      "wins": 5,
+      "losses": 8,
+      "ties": 0,
+      "pointsFor": 1547,
+      "pointsAgainst": 1595,
+      "seed": 8,
+      "finalRank": 8
+    }
+  ],
+  "matchups": [
+    {
+      "week": 1,
+      "type": "regular",
+      "home": {
+        "ownerId": "aaron",
+        "points": 112
+      },
+      "away": {
+        "ownerId": "max",
+        "points": 167
+      },
+      "winner": "max"
+    },
+    {
+      "week": 1,
+      "type": "regular",
+      "home": {
+        "ownerId": "kenny",
+        "points": 116
+      },
+      "away": {
+        "ownerId": "alex",
+        "points": 115
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 1,
+      "type": "regular",
+      "home": {
+        "ownerId": "chase",
+        "points": 132
+      },
+      "away": {
+        "ownerId": "collin",
+        "points": 99
+      },
+      "winner": "chase"
+    },
+    {
+      "week": 1,
+      "type": "regular",
+      "home": {
+        "ownerId": "cody",
+        "points": 93
+      },
+      "away": {
+        "ownerId": "dan",
+        "points": 120
+      },
+      "winner": "dan"
+    },
+    {
+      "week": 1,
+      "type": "regular",
+      "home": {
+        "ownerId": "jordan",
+        "points": 151
+      },
+      "away": {
+        "ownerId": "ben",
+        "points": 101
+      },
+      "winner": "jordan"
+    },
+    {
+      "week": 2,
+      "type": "regular",
+      "home": {
+        "ownerId": "alex",
+        "points": 90
+      },
+      "away": {
+        "ownerId": "collin",
+        "points": 106
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 2,
+      "type": "regular",
+      "home": {
+        "ownerId": "dan",
+        "points": 131
+      },
+      "away": {
+        "ownerId": "aaron",
+        "points": 154
+      },
+      "winner": "aaron"
+    },
+    {
+      "week": 2,
+      "type": "regular",
+      "home": {
+        "ownerId": "ben",
+        "points": 92
+      },
+      "away": {
+        "ownerId": "max",
+        "points": 134
+      },
+      "winner": "max"
+    },
+    {
+      "week": 2,
+      "type": "regular",
+      "home": {
+        "ownerId": "cody",
+        "points": 145
+      },
+      "away": {
+        "ownerId": "kenny",
+        "points": 93
+      },
+      "winner": "cody"
+    },
+    {
+      "week": 2,
+      "type": "regular",
+      "home": {
+        "ownerId": "jordan",
+        "points": 109
+      },
+      "away": {
+        "ownerId": "chase",
+        "points": 109
+      },
+      "winner": "tie"
+    },
+    {
+      "week": 3,
+      "type": "regular",
+      "home": {
+        "ownerId": "dan",
+        "points": 95
+      },
+      "away": {
+        "ownerId": "ben",
+        "points": 148
+      },
+      "winner": "ben"
+    },
+    {
+      "week": 3,
+      "type": "regular",
+      "home": {
+        "ownerId": "alex",
+        "points": 123
+      },
+      "away": {
+        "ownerId": "cody",
+        "points": 84
+      },
+      "winner": "alex"
+    },
+    {
+      "week": 3,
+      "type": "regular",
+      "home": {
+        "ownerId": "collin",
+        "points": 115
+      },
+      "away": {
+        "ownerId": "jordan",
+        "points": 162
+      },
+      "winner": "jordan"
+    },
+    {
+      "week": 3,
+      "type": "regular",
+      "home": {
+        "ownerId": "aaron",
+        "points": 123
+      },
+      "away": {
+        "ownerId": "kenny",
+        "points": 120
+      },
+      "winner": "aaron"
+    },
+    {
+      "week": 3,
+      "type": "regular",
+      "home": {
+        "ownerId": "max",
+        "points": 131
+      },
+      "away": {
+        "ownerId": "chase",
+        "points": 132
+      },
+      "winner": "chase"
+    },
+    {
+      "week": 4,
+      "type": "regular",
+      "home": {
+        "ownerId": "cody",
+        "points": 135
+      },
+      "away": {
+        "ownerId": "jordan",
+        "points": 117
+      },
+      "winner": "cody"
+    },
+    {
+      "week": 4,
+      "type": "regular",
+      "home": {
+        "ownerId": "kenny",
+        "points": 113
+      },
+      "away": {
+        "ownerId": "dan",
+        "points": 101
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 4,
+      "type": "regular",
+      "home": {
+        "ownerId": "chase",
+        "points": 99
+      },
+      "away": {
+        "ownerId": "ben",
+        "points": 135
+      },
+      "winner": "ben"
+    },
+    {
+      "week": 4,
+      "type": "regular",
+      "home": {
+        "ownerId": "aaron",
+        "points": 125
+      },
+      "away": {
+        "ownerId": "alex",
+        "points": 108
+      },
+      "winner": "aaron"
+    },
+    {
+      "week": 4,
+      "type": "regular",
+      "home": {
+        "ownerId": "max",
+        "points": 80
+      },
+      "away": {
+        "ownerId": "collin",
+        "points": 105
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 5,
+      "type": "regular",
+      "home": {
+        "ownerId": "kenny",
+        "points": 91
+      },
+      "away": {
+        "ownerId": "chase",
+        "points": 118
+      },
+      "winner": "chase"
+    },
+    {
+      "week": 5,
+      "type": "regular",
+      "home": {
+        "ownerId": "cody",
+        "points": 162
+      },
+      "away": {
+        "ownerId": "aaron",
+        "points": 173
+      },
+      "winner": "aaron"
+    },
+    {
+      "week": 5,
+      "type": "regular",
+      "home": {
+        "ownerId": "jordan",
+        "points": 128
+      },
+      "away": {
+        "ownerId": "max",
+        "points": 126
+      },
+      "winner": "jordan"
+    },
+    {
+      "week": 5,
+      "type": "regular",
+      "home": {
+        "ownerId": "dan",
+        "points": 121
+      },
+      "away": {
+        "ownerId": "alex",
+        "points": 123
+      },
+      "winner": "alex"
+    },
+    {
+      "week": 5,
+      "type": "regular",
+      "home": {
+        "ownerId": "ben",
+        "points": 134
+      },
+      "away": {
+        "ownerId": "collin",
+        "points": 137
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 6,
+      "type": "regular",
+      "home": {
+        "ownerId": "max",
+        "points": 94
+      },
+      "away": {
+        "ownerId": "alex",
+        "points": 109
+      },
+      "winner": "alex"
+    },
+    {
+      "week": 6,
+      "type": "regular",
+      "home": {
+        "ownerId": "collin",
+        "points": 121
+      },
+      "away": {
+        "ownerId": "dan",
+        "points": 180
+      },
+      "winner": "dan"
+    },
+    {
+      "week": 6,
+      "type": "regular",
+      "home": {
+        "ownerId": "ben",
+        "points": 128
+      },
+      "away": {
+        "ownerId": "cody",
+        "points": 150
+      },
+      "winner": "cody"
+    },
+    {
+      "week": 6,
+      "type": "regular",
+      "home": {
+        "ownerId": "jordan",
+        "points": 74
+      },
+      "away": {
+        "ownerId": "kenny",
+        "points": 106
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 6,
+      "type": "regular",
+      "home": {
+        "ownerId": "chase",
+        "points": 114
+      },
+      "away": {
+        "ownerId": "aaron",
+        "points": 118
+      },
+      "winner": "aaron"
+    },
+    {
+      "week": 7,
+      "type": "regular",
+      "home": {
+        "ownerId": "dan",
+        "points": 92
+      },
+      "away": {
+        "ownerId": "max",
+        "points": 142
+      },
+      "winner": "max"
+    },
+    {
+      "week": 7,
+      "type": "regular",
+      "home": {
+        "ownerId": "cody",
+        "points": 78
+      },
+      "away": {
+        "ownerId": "collin",
+        "points": 154
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 7,
+      "type": "regular",
+      "home": {
+        "ownerId": "kenny",
+        "points": 87
+      },
+      "away": {
+        "ownerId": "ben",
+        "points": 81
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 7,
+      "type": "regular",
+      "home": {
+        "ownerId": "aaron",
+        "points": 130
+      },
+      "away": {
+        "ownerId": "jordan",
+        "points": 101
+      },
+      "winner": "aaron"
+    },
+    {
+      "week": 7,
+      "type": "regular",
+      "home": {
+        "ownerId": "alex",
+        "points": 83
+      },
+      "away": {
+        "ownerId": "chase",
+        "points": 94
+      },
+      "winner": "chase"
+    },
+    {
+      "week": 8,
+      "type": "regular",
+      "home": {
+        "ownerId": "max",
+        "points": 118
+      },
+      "away": {
+        "ownerId": "cody",
+        "points": 157
+      },
+      "winner": "cody"
+    },
+    {
+      "week": 8,
+      "type": "regular",
+      "home": {
+        "ownerId": "collin",
+        "points": 120
+      },
+      "away": {
+        "ownerId": "kenny",
+        "points": 138
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 8,
+      "type": "regular",
+      "home": {
+        "ownerId": "ben",
+        "points": 109
+      },
+      "away": {
+        "ownerId": "aaron",
+        "points": 140
+      },
+      "winner": "aaron"
+    },
+    {
+      "week": 8,
+      "type": "regular",
+      "home": {
+        "ownerId": "jordan",
+        "points": 116
+      },
+      "away": {
+        "ownerId": "alex",
+        "points": 152
+      },
+      "winner": "alex"
+    },
+    {
+      "week": 8,
+      "type": "regular",
+      "home": {
+        "ownerId": "chase",
+        "points": 112
+      },
+      "away": {
+        "ownerId": "dan",
+        "points": 93
+      },
+      "winner": "chase"
+    },
+    {
+      "week": 9,
+      "type": "regular",
+      "home": {
+        "ownerId": "kenny",
+        "points": 114
+      },
+      "away": {
+        "ownerId": "max",
+        "points": 102
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 9,
+      "type": "regular",
+      "home": {
+        "ownerId": "aaron",
+        "points": 93
+      },
+      "away": {
+        "ownerId": "cody",
+        "points": 132
+      },
+      "winner": "cody"
+    },
+    {
+      "week": 9,
+      "type": "regular",
+      "home": {
+        "ownerId": "collin",
+        "points": 87
+      },
+      "away": {
+        "ownerId": "chase",
+        "points": 107
+      },
+      "winner": "chase"
+    },
+    {
+      "week": 9,
+      "type": "regular",
+      "home": {
+        "ownerId": "alex",
+        "points": 123
+      },
+      "away": {
+        "ownerId": "dan",
+        "points": 102
+      },
+      "winner": "alex"
+    },
+    {
+      "week": 9,
+      "type": "regular",
+      "home": {
+        "ownerId": "ben",
+        "points": 187
+      },
+      "away": {
+        "ownerId": "jordan",
+        "points": 118
+      },
+      "winner": "ben"
+    },
+    {
+      "week": 10,
+      "type": "regular",
+      "home": {
+        "ownerId": "aaron",
+        "points": 123
+      },
+      "away": {
+        "ownerId": "collin",
+        "points": 144
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 10,
+      "type": "regular",
+      "home": {
+        "ownerId": "alex",
+        "points": 105
+      },
+      "away": {
+        "ownerId": "kenny",
+        "points": 100
+      },
+      "winner": "alex"
+    },
+    {
+      "week": 10,
+      "type": "regular",
+      "home": {
+        "ownerId": "max",
+        "points": 133
+      },
+      "away": {
+        "ownerId": "ben",
+        "points": 74
+      },
+      "winner": "max"
+    },
+    {
+      "week": 10,
+      "type": "regular",
+      "home": {
+        "ownerId": "dan",
+        "points": 111
+      },
+      "away": {
+        "ownerId": "cody",
+        "points": 116
+      },
+      "winner": "cody"
+    },
+    {
+      "week": 10,
+      "type": "regular",
+      "home": {
+        "ownerId": "chase",
+        "points": 128
+      },
+      "away": {
+        "ownerId": "jordan",
+        "points": 117
+      },
+      "winner": "chase"
+    },
+    {
+      "week": 11,
+      "type": "regular",
+      "home": {
+        "ownerId": "alex",
+        "points": 139
+      },
+      "away": {
+        "ownerId": "ben",
+        "points": 143
+      },
+      "winner": "ben"
+    },
+    {
+      "week": 11,
+      "type": "regular",
+      "home": {
+        "ownerId": "aaron",
+        "points": 61
+      },
+      "away": {
+        "ownerId": "dan",
+        "points": 98
+      },
+      "winner": "dan"
+    },
+    {
+      "week": 11,
+      "type": "regular",
+      "home": {
+        "ownerId": "jordan",
+        "points": 106
+      },
+      "away": {
+        "ownerId": "collin",
+        "points": 136
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 11,
+      "type": "regular",
+      "home": {
+        "ownerId": "kenny",
+        "points": 116
+      },
+      "away": {
+        "ownerId": "cody",
+        "points": 62
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 11,
+      "type": "regular",
+      "home": {
+        "ownerId": "chase",
+        "points": 113
+      },
+      "away": {
+        "ownerId": "max",
+        "points": 110
+      },
+      "winner": "chase"
+    },
+    {
+      "week": 12,
+      "type": "regular",
+      "home": {
+        "ownerId": "dan",
+        "points": 155
+      },
+      "away": {
+        "ownerId": "jordan",
+        "points": 103
+      },
+      "winner": "dan"
+    },
+    {
+      "week": 12,
+      "type": "regular",
+      "home": {
+        "ownerId": "cody",
+        "points": 109
+      },
+      "away": {
+        "ownerId": "alex",
+        "points": 114
+      },
+      "winner": "alex"
+    },
+    {
+      "week": 12,
+      "type": "regular",
+      "home": {
+        "ownerId": "ben",
+        "points": 127
+      },
+      "away": {
+        "ownerId": "chase",
+        "points": 101
+      },
+      "winner": "ben"
+    },
+    {
+      "week": 12,
+      "type": "regular",
+      "home": {
+        "ownerId": "kenny",
+        "points": 85
+      },
+      "away": {
+        "ownerId": "aaron",
+        "points": 92
+      },
+      "winner": "aaron"
+    },
+    {
+      "week": 12,
+      "type": "regular",
+      "home": {
+        "ownerId": "collin",
+        "points": 115
+      },
+      "away": {
+        "ownerId": "max",
+        "points": 96
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 13,
+      "type": "regular",
+      "home": {
+        "ownerId": "cody",
+        "points": 106
+      },
+      "away": {
+        "ownerId": "chase",
+        "points": 148
+      },
+      "winner": "chase"
+    },
+    {
+      "week": 13,
+      "type": "regular",
+      "home": {
+        "ownerId": "dan",
+        "points": 85
+      },
+      "away": {
+        "ownerId": "kenny",
+        "points": 106
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 13,
+      "type": "regular",
+      "home": {
+        "ownerId": "max",
+        "points": 136
+      },
+      "away": {
+        "ownerId": "jordan",
+        "points": 102
+      },
+      "winner": "max"
+    },
+    {
+      "week": 13,
+      "type": "regular",
+      "home": {
+        "ownerId": "alex",
+        "points": 127
+      },
+      "away": {
+        "ownerId": "aaron",
+        "points": 111
+      },
+      "winner": "alex"
+    },
+    {
+      "week": 13,
+      "type": "regular",
+      "home": {
+        "ownerId": "collin",
+        "points": 111
+      },
+      "away": {
+        "ownerId": "ben",
+        "points": 88
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 14,
+      "type": "playoff",
+      "home": {
+        "ownerId": "alex",
+        "points": 107
+      },
+      "away": {
+        "ownerId": "kenny",
+        "points": 115
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 14,
+      "type": "playoff",
+      "home": {
+        "ownerId": "collin",
+        "points": 151
+      },
+      "away": {
+        "ownerId": "cody",
+        "points": 135
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 14,
+      "type": "consolation",
+      "home": {
+        "ownerId": "max",
+        "points": 107
+      },
+      "away": {
+        "ownerId": "ben",
+        "points": 65
+      },
+      "winner": "max"
+    },
+    {
+      "week": 14,
+      "type": "consolation",
+      "home": {
+        "ownerId": "dan",
+        "points": 110
+      },
+      "away": {
+        "ownerId": "jordan",
+        "points": 129
+      },
+      "winner": "jordan"
+    },
+    {
+      "week": 15,
+      "type": "playoff",
+      "home": {
+        "ownerId": "chase",
+        "points": 144
+      },
+      "away": {
+        "ownerId": "kenny",
+        "points": 154
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 15,
+      "type": "playoff",
+      "home": {
+        "ownerId": "aaron",
+        "points": 142
+      },
+      "away": {
+        "ownerId": "collin",
+        "points": 102
+      },
+      "winner": "aaron"
+    },
+    {
+      "week": 15,
+      "type": "consolation",
+      "home": {
+        "ownerId": "alex",
+        "points": 142
+      },
+      "away": {
+        "ownerId": "cody",
+        "points": 149
+      },
+      "winner": "cody"
+    },
+    {
+      "week": 15,
+      "type": "consolation",
+      "home": {
+        "ownerId": "max",
+        "points": 149
+      },
+      "away": {
+        "ownerId": "jordan",
+        "points": 131
+      },
+      "winner": "max"
+    },
+    {
+      "week": 15,
+      "type": "consolation",
+      "home": {
+        "ownerId": "ben",
+        "points": 161
+      },
+      "away": {
+        "ownerId": "dan",
+        "points": 108
+      },
+      "winner": "ben"
+    },
+    {
+      "week": 16,
+      "type": "playoff",
+      "home": {
+        "ownerId": "aaron",
+        "points": 87
+      },
+      "away": {
+        "ownerId": "kenny",
+        "points": 140
+      },
+      "winner": "kenny"
+    },
+    {
+      "week": 16,
+      "type": "consolation",
+      "home": {
+        "ownerId": "chase",
+        "points": 107
+      },
+      "away": {
+        "ownerId": "collin",
+        "points": 128
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 16,
+      "type": "consolation",
+      "home": {
+        "ownerId": "alex",
+        "points": 129
+      },
+      "away": {
+        "ownerId": "cody",
+        "points": 156
+      },
+      "winner": "cody"
+    },
+    {
+      "week": 16,
+      "type": "consolation",
+      "home": {
+        "ownerId": "max",
+        "points": 117
+      },
+      "away": {
+        "ownerId": "ben",
+        "points": 107
+      },
+      "winner": "max"
+    },
+    {
+      "week": 16,
+      "type": "consolation",
+      "home": {
+        "ownerId": "dan",
+        "points": 91
+      },
+      "away": {
+        "ownerId": "jordan",
+        "points": 109
+      },
+      "winner": "jordan"
+    }
+  ]
+}

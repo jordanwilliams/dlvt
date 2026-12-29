@@ -1,0 +1,35 @@
+# DLVT
+
+League history for the DLVT: browse a season, or compare owners across all of them.
+
+## Stack
+
+Vite, React, TypeScript, Tailwind, shadcn/ui, TanStack Router, Vercel. No backend.
+
+## Data
+
+- ESPN league 1594305, 2018 on, synced into committed JSON
+- 2013–2017: champions only (lost in ESPN's backend switch)
+- Toilet bowl losers are kept by hand and override ESPN
+
+## Pages
+
+- [x] **Home**: titles per owner, then the current season's playoffs or matchups and standings
+- [x] **Seasons**: standings, playoff bracket, weekly matchups
+- [x] **Champions**: titles per owner and winners by year
+- [x] **Owners**: career stats, every season, record against everyone
+- [x] **All-time**: sortable owner stats, regular season or playoffs
+- [x] **Head-to-head**: any two owners' games, plus the full grid
+- [x] **Records**: scores, blowouts, close games, streaks, best and worst seasons
+
+## Next
+
+- [ ] Deploy to Vercel and move `dlvt.vercel.app` over
+- [ ] Sync the final 2026 results and add its toilet bowl loser
+
+## Ideas
+
+- Automatic weekly sync
+- Draft history
+- Luck rating: record vs. expected wins
+- Offline support (service worker)
