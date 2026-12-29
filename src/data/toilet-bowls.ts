@@ -11,4 +11,5 @@ export const toiletBowls: { year: number; ownerId: string }[] = [
   { year: 2023, ownerId: 'alex' },
   { year: 2024, ownerId: 'chase' },
   { year: 2025, ownerId: 'aaron' },
+  { year: 2026, ownerId: 'max' },
 ];

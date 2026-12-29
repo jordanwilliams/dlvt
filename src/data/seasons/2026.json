@@ -1082,19 +1082,71 @@
       "type": "playoff",
       "home": {
         "ownerId": "kenny",
-        "points": 0
+        "points": 127
       },
       "away": {
         "ownerId": "jordan",
-        "points": 0
+        "points": 128.28
       },
-      "winner": null
+      "winner": "jordan"
     },
     {
       "week": 16,
       "type": "playoff",
       "home": {
         "ownerId": "cody",
+        "points": 85.38
+      },
+      "away": {
+        "ownerId": "chase",
+        "points": 91.6
+      },
+      "winner": "chase"
+    },
+    {
+      "week": 16,
+      "type": "consolation",
+      "home": {
+        "ownerId": "collin",
+        "points": 125.68
+      },
+      "away": {
+        "ownerId": "ben",
+        "points": 94.3
+      },
+      "winner": "collin"
+    },
+    {
+      "week": 16,
+      "type": "consolation",
+      "home": {
+        "ownerId": "aaron",
+        "points": 96.6
+      },
+      "away": {
+        "ownerId": "alex",
+        "points": 114.64
+      },
+      "winner": "alex"
+    },
+    {
+      "week": 16,
+      "type": "consolation",
+      "home": {
+        "ownerId": "max",
+        "points": 89.36
+      },
+      "away": {
+        "ownerId": "dan",
+        "points": 131.22
+      },
+      "winner": "dan"
+    },
+    {
+      "week": 17,
+      "type": "playoff",
+      "home": {
+        "ownerId": "jordan",
         "points": 0
       },
       "away": {
@@ -1104,7 +1156,20 @@
       "winner": null
     },
     {
-      "week": 16,
+      "week": 17,
+      "type": "consolation",
+      "home": {
+        "ownerId": "kenny",
+        "points": 0
+      },
+      "away": {
+        "ownerId": "cody",
+        "points": 0
+      },
+      "winner": null
+    },
+    {
+      "week": 17,
       "type": "consolation",
       "home": {
         "ownerId": "collin",
@@ -1117,27 +1182,27 @@
       "winner": null
     },
     {
-      "week": 16,
+      "week": 17,
+      "type": "consolation",
+      "home": {
+        "ownerId": "alex",
+        "points": 0
+      },
+      "away": {
+        "ownerId": "dan",
+        "points": 0
+      },
+      "winner": null
+    },
+    {
+      "week": 17,
       "type": "consolation",
       "home": {
         "ownerId": "aaron",
         "points": 0
       },
       "away": {
-        "ownerId": "alex",
-        "points": 0
-      },
-      "winner": null
-    },
-    {
-      "week": 16,
-      "type": "consolation",
-      "home": {
         "ownerId": "max",
-        "points": 0
-      },
-      "away": {
-        "ownerId": "dan",
         "points": 0
       },
       "winner": null
