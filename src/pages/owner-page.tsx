@@ -19,7 +19,12 @@ import { champions, getTeamName } from '@/data/league';
 import { getOwnerName, owners } from '@/data/owners';
 import { seasons } from '@/data/seasons';
 import { toiletBowls } from '@/data/toilet-bowls';
-import { formatPct, formatPoints, formatRecord } from '@/lib/format';
+import {
+  formatLuck,
+  formatPct,
+  formatPoints,
+  formatRecord,
+} from '@/lib/format';
 import {
   getCareers,
   getGames,
@@ -28,6 +33,7 @@ import {
   top,
   winPct,
 } from '@/lib/stats';
+import { getFinalsRecords } from '@/lib/title-history';
 
 export function OwnerPage() {
   const { ownerId } = useParams({ from: '/owners/$ownerId' });
@@ -56,6 +62,8 @@ function OwnerDetails({ ownerId }: { ownerId: string }) {
   );
   const [best] = top(scores, (s) => s.points);
   const [worst] = top(scores, (s) => s.points, 'lowest');
+
+  const finals = getFinalsRecords(seasons).find((f) => f.ownerId === ownerId);
 
   const history = seasons.flatMap((season) => {
     const team = season.teams.find((t) => t.ownerId === ownerId);
@@ -88,8 +96,23 @@ function OwnerDetails({ ownerId }: { ownerId: string }) {
       detail: `${career.playoffAppearances} of ${history.length} ${history.length === 1 ? 'season' : 'seasons'}`,
     },
     {
+      label: 'Championship games',
+      value: finals ? `${finals.wins}-${finals.losses}` : '0-0',
+      detail: 'Since 2018',
+    },
+    {
+      label: 'Luck',
+      value: formatLuck(career.luck),
+      detail: 'Wins vs. expected',
+    },
+    {
       label: 'Points per game',
       value: formatPoints(career.pointsPerGame),
+      detail: 'Regular season',
+    },
+    {
+      label: 'Weekly high scores',
+      value: career.weeklyHighs,
       detail: 'Regular season',
     },
     {
@@ -118,7 +141,7 @@ function OwnerDetails({ ownerId }: { ownerId: string }) {
 
       <Card>
         <CardContent>
-          <dl className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4">
+          <dl className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-5">
             {stats.map(({ label, value, detail }) => (
               <div key={label}>
                 <dt className="text-xs text-muted-foreground">{label}</dt>

@@ -1,3 +1,4 @@
+import { getSeasonLuck } from '@/lib/luck';
 import type { GameType, Matchup, Season, SeasonTeam } from '@/lib/types';
 
 /** Consolation games never count toward stats. */
@@ -16,6 +17,10 @@ export type Career = WinLoss & {
   titles: number;
   toiletBowls: number;
   playoffAppearances: number;
+  /** Wins above expected. Regular season, whatever the scope. */
+  luck: number;
+  /** Weeks with the top score. Regular season, whatever the scope. */
+  weeklyHighs: number;
 };
 
 export type YearlyResult = { year: number; ownerId: string };
@@ -89,12 +94,21 @@ export function getCareers(
         toiletBowls: toiletBowls.filter((t) => t.ownerId === team.ownerId)
           .length,
         playoffAppearances: 0,
+        luck: 0,
+        weeklyHighs: 0,
       };
       if (playoffsSet && team.seed <= season.playoffTeams) {
         career.playoffAppearances += 1;
       }
       careers.set(team.ownerId, career);
     }
+  }
+
+  for (const { ownerId, luck, weeklyHighs } of seasons.flatMap(getSeasonLuck)) {
+    const career = careers.get(ownerId);
+    if (!career) continue;
+    career.luck += luck;
+    career.weeklyHighs += weeklyHighs;
   }
 
   for (const game of getGames(seasons, [scope])) {

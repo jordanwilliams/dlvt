@@ -16,11 +16,16 @@ Vite, React, TypeScript, Tailwind, shadcn/ui, TanStack Router, Vercel. No backen
 
 - [x] **Home**: titles per owner, then the current season's playoffs or matchups and standings
 - [x] **Seasons**: standings, playoff bracket, weekly matchups
-- [x] **Champions**: titles per owner and winners by year
+- [x] **Champions**: titles per owner, championship game records, winners by year
 - [x] **Owners**: career stats, every season, record against everyone
 - [x] **All-time**: sortable owner stats, regular season or playoffs
 - [x] **Head-to-head**: any two owners' games, plus the full grid
 - [x] **Records**: scores, blowouts, close games, streaks, best and worst seasons
+
+## Luck
+
+Actual wins minus expected wins, regular season only. Each week, expected wins
+is the share of the league a team outscored: beating 7 of 9 teams is worth 0.78.
 
 ## Next
 
@@ -31,5 +36,4 @@ Vite, React, TypeScript, Tailwind, shadcn/ui, TanStack Router, Vercel. No backen
 
 - Automatic weekly sync
 - Draft history
-- Luck rating: record vs. expected wins
 - Offline support (service worker)

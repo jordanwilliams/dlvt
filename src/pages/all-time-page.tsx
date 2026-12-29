@@ -15,7 +15,12 @@ import {
 import { champions } from '@/data/league';
 import { seasons } from '@/data/seasons';
 import { toiletBowls } from '@/data/toilet-bowls';
-import { formatPct, formatPoints, formatRecord } from '@/lib/format';
+import {
+  formatLuck,
+  formatPct,
+  formatPoints,
+  formatRecord,
+} from '@/lib/format';
 import { getCareers, type Career, type Scope } from '@/lib/stats';
 
 type SortKey = Exclude<keyof Career, 'ownerId'>;
@@ -24,6 +29,8 @@ const columns: {
   key: SortKey;
   label: string;
   title: string;
+  /** Leave out of the playoffs view. */
+  regularOnly?: boolean;
   format?: (value: number, career: Career) => string;
 }[] = [
   {
@@ -39,6 +46,19 @@ const columns: {
     key: 'playoffAppearances',
     label: 'Playoffs',
     title: 'Playoff appearances',
+  },
+  {
+    key: 'luck',
+    label: 'Luck',
+    title: 'Luck',
+    regularOnly: true,
+    format: formatLuck,
+  },
+  {
+    key: 'weeklyHighs',
+    label: 'Highs',
+    title: 'Weekly high scores',
+    regularOnly: true,
   },
   {
     key: 'pointsPerGame',
@@ -73,6 +93,17 @@ export function AllTimePage() {
       b.winPct - a.winPct
   );
 
+  const visibleColumns = columns.filter(
+    ({ regularOnly }) => scope === 'regular' || !regularOnly
+  );
+
+  function handleScopeChange(next: Scope) {
+    setScope(next);
+    if (columns.find(({ key }) => key === sort.key)?.regularOnly) {
+      setSort({ key: 'wins', descending: true });
+    }
+  }
+
   function handleSort(key: SortKey) {
     setSort((current) => ({
       key,
@@ -83,7 +114,7 @@ export function AllTimePage() {
   return (
     <>
       <PageHeader title="All-time" description="2018 on, titles from 2013">
-        <ScopeToggle value={scope} onChange={setScope} />
+        <ScopeToggle value={scope} onChange={handleScopeChange} />
       </PageHeader>
       <Card>
         <CardContent>
@@ -93,7 +124,7 @@ export function AllTimePage() {
                 <TableHead className="sticky left-0 z-10 bg-card">
                   Owner
                 </TableHead>
-                {columns.map(({ key, label, title }) => (
+                {visibleColumns.map(({ key, label, title }) => (
                   <SortableHead
                     key={key}
                     label={label}
@@ -117,7 +148,7 @@ export function AllTimePage() {
                   <TableCell className="sticky left-0 z-10 bg-card font-medium">
                     <OwnerLink ownerId={career.ownerId} />
                   </TableCell>
-                  {columns.map(({ key, format }) => (
+                  {visibleColumns.map(({ key, format }) => (
                     <TableCell key={key} className="text-right tabular-nums">
                       {format ? format(career[key], career) : career[key]}
                     </TableCell>
@@ -126,6 +157,13 @@ export function AllTimePage() {
               ))}
             </TableBody>
           </Table>
+          {scope === 'regular' && (
+            <p className="text-xs text-muted-foreground">
+              Luck is actual wins minus expected wins, based on how each week's
+              score compares with every other team's. Highs is how many times
+              they had the week's top score.
+            </p>
+          )}
         </CardContent>
       </Card>
     </>

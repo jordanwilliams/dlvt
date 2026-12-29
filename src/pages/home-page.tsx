@@ -28,7 +28,7 @@ export function HomePage() {
           <CardDescription>Since 2013</CardDescription>
           <CardAction>
             <Button asChild variant="outline" size="sm">
-              <Link to="/champions">All champions</Link>
+              <Link to="/champions">By year</Link>
             </Button>
           </CardAction>
         </CardHeader>

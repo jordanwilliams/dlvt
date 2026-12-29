@@ -10,7 +10,8 @@ import {
 } from '@/components/ui/card';
 import { getOwnerName } from '@/data/owners';
 import { seasons } from '@/data/seasons';
-import { formatRecord } from '@/lib/format';
+import { formatLuck, formatRecord } from '@/lib/format';
+import { getSeasonLuck, type SeasonLuck } from '@/lib/luck';
 import {
   getGames,
   getMargins,
@@ -61,6 +62,14 @@ function streakEntry(streak: Streak): Entry {
   };
 }
 
+function luckEntry(season: SeasonLuck): Entry {
+  return {
+    title: <OwnerLink ownerId={season.ownerId} />,
+    detail: `${season.year} · ${season.wins} wins, ${season.expectedWins.toFixed(1)} expected`,
+    value: formatLuck(season.luck),
+  };
+}
+
 const games = getGames(seasons, ['regular', 'playoff']);
 const regularGames = getGames(seasons, ['regular']);
 const scores = getScores(games);
@@ -70,6 +79,8 @@ const seasonRecords = seasons
   .flatMap((season) =>
     season.teams.map((team) => ({ ...team, year: season.year }))
   );
+
+const seasonLuck = seasons.filter(isRegularSeasonOver).flatMap(getSeasonLuck);
 
 const sections: { title: string; description?: string; entries: Entry[] }[] = [
   {
@@ -119,6 +130,16 @@ const sections: { title: string; description?: string; entries: Entry[] }[] = [
       detail: `${team.name} · ${team.year}`,
       value: formatRecord(team),
     })),
+  },
+  {
+    title: 'Luckiest seasons',
+    description: 'Wins above what their weekly scores deserved',
+    entries: top(seasonLuck, (s) => s.luck).map(luckEntry),
+  },
+  {
+    title: 'Unluckiest seasons',
+    description: 'Wins below what their weekly scores deserved',
+    entries: top(seasonLuck, (s) => s.luck, 'lowest').map(luckEntry),
   },
 ];
 

@@ -15,3 +15,10 @@ export function formatPoints(value: number, digits = 1): string {
     maximumFractionDigits: digits,
   });
 }
+
+/** +2.9 or −3.3 */
+export function formatLuck(value: number): string {
+  const rounded = Math.abs(value).toFixed(1);
+  if (rounded === '0.0') return rounded;
+  return `${value > 0 ? '+' : '−'}${rounded}`;
+}
