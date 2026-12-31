@@ -11,7 +11,6 @@ DLVT is a static site for a fantasy football league's history. See `PLAN.md` for
 - Prefer function declarations for React components
 - Prefer `type` over `interface`
 - Use Tailwind CSS and shadcn/ui components; design for phones first
-- Commit straight to `main`, no branches or PRs. Leave pushing to me
 
 ## Data
 
